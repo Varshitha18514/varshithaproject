@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navbar Design</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #e5e5e5;
+        }
+
+        /* Common Navbar Style */
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            margin: 30px;
+            border-radius: 5px;
+        }
+
+        .logo{
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .menu{
+            display: flex;
+            gap: 30px;
+        }
+
+        .menu a{
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .search-box{
+            display: flex;
+            gap: 10px;
+        }
+
+        .search-box input{
+            padding: 6px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+
+        .search-box button{
+            padding: 6px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        /* First Navbar (Dark) */
+        .dark{
+            background-color: #1f2937;
+            color: white;
+        }
+
+        .dark .menu a{
+            color: white;
+        }
+
+        .dark button{
+            background: transparent;
+            color: white;
+            border: 1px solid white;
+        }
+
+        /* Second Navbar (Blue) */
+        .blue{
+            background-color: #2563eb;
+            color: white;
+        }
+
+        .blue .menu a{
+            color: white;
+        }
+
+        .blue button{
+            background: transparent;
+            color: white;
+            border: 1px solid white;
+        }
+
+        /* Third Navbar (Light Gray) */
+        .light{
+            background-color: #cbd5e1;
+            color: black;
+        }
+
+        .light .menu a{
+            color: black;
+        }
+
+        .light button{
+            background: transparent;
+            color: black;
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Dark Navbar -->
+    <div class="navbar dark">
+        <div class="logo">Brand</div>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Products</a>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+            <button>Search</button>
+        </div>
+    </div>
+
+
+    <!-- Blue Navbar -->
+    <div class="navbar blue">
+        <div class="logo">Brand</div>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Products</a>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+            <button>Search</button>
+        </div>
+    </div>
+
+
+    <!-- Light Navbar -->
+    <div class="navbar light">
+        <div class="logo">Brand</div>
+
+        <div class="menu">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Products</a>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Search">
+            <button>Search</button>
+        </div>
+    </div>
+
+</body>
+</html>
